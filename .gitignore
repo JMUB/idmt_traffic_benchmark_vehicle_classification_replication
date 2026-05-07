@@ -1,0 +1,14 @@
+*.pdf
+*.h5
+*.hdf5
+*.zip
+*.pyc
+__pycache__
+.ipynb_checkpoints
+*.aux
+*.wav
+data/IDMT_Traffic/audio/*.*
+data/IDMT_Traffic/annotation/*.py
+data/IDMT_Traffic/annotation/*.txt
+data/IDMT_Traffic/readme.md
+*.pth
